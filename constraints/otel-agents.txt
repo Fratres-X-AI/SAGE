@@ -1,10 +1,10 @@
 # Dependency set resolved and tested with the [otlp], [openai-agents] and [pydantic-ai] extras
-# (openai-agents==0.24.0, pydantic-ai-slim==2.68.0, opentelemetry-*==1.45.2, Python 3.12).
+# (openai-agents==0.26.0, pydantic-ai-slim==2.68.0, opentelemetry-*==1.45.2, Python 3.12).
 # Kept separate from constraints/langgraph.txt: openai-agents 0.24.0 needs websockets<17,
 # the LangGraph set pins websockets==17.4.
 # Use: pip install -e ".[dev,otlp,openai-agents,pydantic-ai]" "opentelemetry-exporter-otlp-proto-common==1.45.2" -c constraints/otel-agents.txt
 # opentelemetry-exporter-otlp-proto-common is test-only (tests/integration_otlp encodes live SDK spans).
-openai-agents==0.24.0
+openai-agents==0.26.0
 pydantic-ai-slim==2.68.0
 pydantic-graph==2.68.0
 opentelemetry-api==1.45.2
