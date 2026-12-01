@@ -12,7 +12,7 @@ tenacity==9.2.1
 jsonpatch==1.47
 jsonpointer==3.12
 PyYAML==6.0.3
-packaging==26.3
+packaging==26.4
 orjson==3.13.0
 requests==2.34.2
 requests-toolbelt==1.0.0
