@@ -18,7 +18,7 @@ requests==2.34.2
 requests-toolbelt==1.0.0
 urllib3==2.8.0
 idna==3.20
-certifi==2026.10.23
+certifi==2026.11.20
 charset-normalizer==3.5.2
 zstandard==0.25.0
 uuid_utils==0.19.0
